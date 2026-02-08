@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+.main-content {
+    flex: 1; 
+}
+footer, header {
+    background-color: rgba(137, 43, 226, 0.243);
+    color: rgba(45, 73, 75, 0.861);
+}
+
+nav {
+    background-color: rgba(65, 52, 118, 0.792);
+}
+
+main {
+    background-color: rgba(245, 243, 254, 0.27);
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover {
+    color:rgb(244, 255, 127);
+}
+
+.active-page {
+    background-color: aliceblue;
+    color: black;
+}
+
+.active-page:hover {
+    color: rgba(65, 52, 118, 0.178);
+}
+
+ #logo-image {
+    width: 10%;
+ }
+
+#displayDateTime {
+    font-weight: bold;
+    color: rgba(65, 52, 118, 0.792);
+}
+
+/* Browse Available Pets */
+.petsListings p{
+    padding-left: 10px;
+ }
+
+ #allAvailablePets img {
+    width: 50%;
+    padding: 10px;
+}
+
+#allAvailablePets {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#allAvailablePets button {
+    background-color: rgba(65, 52, 118, 0.553);
+    color: white;
+}
+
+
+
+
+
+@media (min-width: 768px) {
+    .row {
+        flex-grow: 1;
+        display: flex;
+    }
+    
+    .sidebar {
+        min-height: 100vh; 
+    }
+
+    .main-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #logo {
+        width: 100%; 
+        max-width: 60%;
+    }
+}
+
+@media (max-width: 768px) {
+    #allAvailablePets {
+        display: block;
+        width: 100%;
+    }
+
+    #allAvailablePets tr {
+        display: block;
+        margin-bottom: 2rem;
+    }
+
+    #allAvailablePets td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 1.5rem;
+    }
+
+    #allAvailablePets img {
+        width: 90%;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .petsListings p {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    #allAvailablePets button {
+        display: block;
+        margin: 10px auto 0;
+    }
+}

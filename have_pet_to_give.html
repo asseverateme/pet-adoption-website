@@ -1,0 +1,118 @@
+<!-- pet to give -->
+    <div class="container-fluid main-content">
+        <div class="row">
+            <!-- navigation menu -->
+            <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block sidebar collapse p-3 h-auto">
+                <ul class="nav flex-column">
+                    <li class="nav-item"><a target="_blank" href="/home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a target="_blank" href="/browse_pets" class="nav-link">Browse Available Pets</a></li>
+                    <li class="nav-item"><a target="_blank" href="/find_dog_cat" class="nav-link">Find a dog/cat</a></li>
+                    <li class="nav-item"><a target="_blank" href="/dog_care" class="nav-link">Dog Care</a></li>
+                    <li class="nav-item"><a target="_blank" href="/cat_care" class="nav-link">Cat Care</a></li>
+                    <li class="nav-item active-page"><a target="_blank" href="/have_pet_to_give" class="nav-link active-page">Have a pet to give away</a></li>
+                    <li class="nav-item"><a target="_blank" href="/contact_us" class="nav-link">Contact Us</a></li>
+                    <li class="nav-item"><a target="_blank" href="/create_account" class="nav-link">Create an Account</a></li>
+                </ul>
+            </nav>
+
+            <!-- main content -->
+            <main class="col-md-9 col-lg-10 p-4">
+                <form>
+                    <h1>Have a pet to give away?</h1>
+                    <fieldset>
+                        <legend class="titles">Fill out this form to post your pet on our website</legend>
+                        <p>Who do you want to put up for adoption?
+                        <label><input type="radio" name="catOrDog">Cat</label>
+                        <label><input type="radio" name="catOrDog">Dog</label>
+                        </p>
+        
+                        <p>What is the breed of your cat/dog?</p>
+                            <p>
+                            <label><input type="radio" name="breedForAdoption">German Shepherd</label>
+                            <label><input type="radio" name="breedForAdoption">Bulldog</label>
+                            <label><input type="radio" name="breedForAdoption">Labrador Retriever</label>
+                            <label><input type="radio" name="breedForAdoption">Golden Retriever</label>
+                            <label><input type="radio" name="breedForAdoption">French Bulldog</label>
+                            <label><input type="radio" name="breedForAdoption">Husky</label>
+                            <label><input type="radio" name="breedForAdoption">Rottweiler</label>
+                            <label><input type="radio" name="breedForAdoption">Poodle</label>
+                            <label><input type="radio" name="breedForAdoption">Chihuahua</label>
+                            <label><input type="radio" name="breedForAdoption">Boxer</label>
+                            <label><input type="radio" name="breedForAdoption">Dachshund</label>
+                            <label><input type="radio" name="breedForAdoption">English Cocker Spaniel</label>
+                            <label><input type="radio" name="breedForAdoption">Pomerianian</label>
+                            <label><input type="radio" name="breedForAdoption">Yorkshire Terrier</label>
+                            <label><input type="radio" name="breedForAdoption">Corgi</label>
+                            <label><input type="radio" name="breedForAdoption">Dobermann</label>
+                            <label><input type="radio" name="breedForAdoption">Samoyed</label>
+                            <label><input type="radio" name="breedForAdoption">Maltipoo</label>
+                            </p>
+        
+                            <br>
+        
+                            <p><label><input type="radio" name="breedForAdoption">Siamese</label>
+                            <label><input type="radio" name="breedForAdoption">British Shorthair</label>
+                            <label><input type="radio" name="breedForAdoption">Maine Coon</label>
+                            <label><input type="radio" name="breedForAdoption">Sphynx</label>
+                            <label><input type="radio" name="breedForAdoption">American Shorthair</label>
+                            <label><input type="radio" name="breedForAdoption">Scottish Fold</label>
+                            <label><input type="radio" name="breedForAdoption">Siberian</label>
+                            <label><input type="radio" name="breedForAdoption">Russian Blue</label>
+                            <label><input type="radio" name="breedForAdoption">Munchkin</label>
+                            <label><input type="radio" name="breedForAdoption">Devon Rex</label>
+                            <label><input type="radio" name="breedForAdoption">Balinese</label>
+                            <label><input type="radio" name="breedForAdoption">Himalayan</label>
+                            <label><input type="radio" name="breedForAdoption">Japanese Bobtail</label>
+                            <label><input type="radio" name="breedForAdoption">Ragamuffin</label>
+                            <label><input type="radio" name="breedForAdoption">Somali</label>
+                            <label><input type="radio" name="breedForAdoption">Ragdoll</label>
+                            </p>
+        
+                            <label><input type="radio" name="breedForAdoption">Mix Breed</label>
+                            <label><input type="radio" name="breedForAdoption">Other</label>
+        
+                            <p>
+                                Age of your pet:
+                                <select name="age">
+                                    <option>3 months to 1 year</option>
+                                    <option>1 to 3 years</option>
+                                    <option>3 to 5 years</option>
+                                    <option>5 to 10 years</option>
+                                    <option>10 to 15 years</option>
+                                    <option>15 years and older</option>
+                                </select>
+                            </p>
+                                
+                            <p>
+                                Gender: 
+                                    <label><input type="radio" name="gender">Male</label>
+                                    <label><input type="radio" name="gender">Female</label>
+                                    <label><input type="radio" name="gender">Doesn't matter</label>
+                            </p>
+        
+                            <p>Your pet gets along with:
+                                <label><input type="checkbox" name="getAlongWith">Dogs</label>
+                                <label><input type="checkbox" name="getAlongWith">Cats</label>
+                                <label><input type="checkbox" name="getAlongWith">Children</label>
+                            </p>
+        
+                            <p>Tell us something about your pet: </p>
+                                <textarea name="petDescription" rows="3" cols="50"></textarea>
+        
+                            <p>Your First Name: <input type="text" name="firstName"></p>
+                            <p>Your Last Name: <input type="text" name="lastName"></p>
+        
+                            
+                            <p>Email: <input type="email" name="email"></p>
+                            
+        
+                            <input type="reset"
+                                value="Reset">
+                            <input onclick="validatePetGiveForm(event)" type="submit"
+                                value="Submit">
+                    </fieldset>
+                </form>
+            </main>
+
+        </div>
+    </div>

@@ -1,0 +1,134 @@
+<!-- find dog/cat -->
+    <div class="container-fluid main-content">
+        <div class="row">
+            <!-- navigation menu -->
+            <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block sidebar collapse p-3 h-auto">
+                <ul class="nav flex-column">
+                    <li class="nav-item"><a target="_blank" href="/home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a target="_blank" href="/browse_pets" class="nav-link">Browse Available Pets</a></li>
+                    <li class="nav-item active-page"><a target="_blank" href="/find_dog_cat" class="nav-link active-page">Find a dog/cat</a></li>
+                    <li class="nav-item"><a target="_blank" href="/dog_care" class="nav-link">Dog Care</a></li>
+                    <li class="nav-item"><a target="_blank" href="/cat_care" class="nav-link">Cat Care</a></li>
+                    <li class="nav-item"><a target="_blank" href="/have_pet_to_give" class="nav-link">Have a pet to give away</a></li>
+                    <li class="nav-item"><a target="_blank" href="/contact_us" class="nav-link">Contact Us</a></li>
+                    <li class="nav-item"><a target="_blank" href="/create_account" class="nav-link">Create an Account</a></li>
+                </ul>
+            </nav>
+
+            <!-- main content -->
+            <main class="col-md-9 col-lg-10 p-4">
+                <h2 class="pageTitles">Find your future pet</h2>
+            <fieldset>
+                <legend>Fill out this form if you're looking for a dog:</legend>
+                <form id="dogForm">
+                    <p>What are the breeds you prefer?</p>
+                    <label><input type="checkbox" name="preferredBreed" value="German Shepherd">German Shepherd</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Bulldog">Bulldog</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Labrador Retriever">Labrador Retriever</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Golden Retriever">Golden Retriever</label>
+                    <label><input type="checkbox" name="preferredBreed" value="French Bulldog">French Bulldog</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Husky">Husky</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Rottweiler">Rottweiler</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Poodle">Poodle</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Chihuahua">Chihuahua</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Boxer">Boxer</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Dachshund">Dachshund</label>
+                    <label><input type="checkbox" name="preferredBreed" value="English Cocker Spaniel">English Cocker Spaniel</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Pomerianian">Pomerianian</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Yorkshire Terrier">Yorkshire Terrier</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Corgi">Corgi</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Dobermann">Dobermann</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Samoyed">Samoyed</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Maltipoo">Maltipoo</label>
+                    <label><input type="checkbox" name="preferredBreed" value="Doesn't matter">Doesn't matter</label>
+
+                    <p>
+                        Preferred age of animal:
+                        <select name="age" id="dogAge">
+                            <option>3 months to 1 year</option>
+                            <option>1 to 3 years</option>
+                            <option>3 to 5 years</option>
+                            <option>5 to 10 years</option>
+                            <option>10 to 15 years</option>
+                            <option>15 years and older</option>
+                            <option>Doesn't matter</option>
+                        </select>
+                    </p>
+
+                    <p>Preferred Gender: 
+                        <label><input type="radio" name="gender" value="Male">Male</label>
+                        <label><input type="radio" name="gender" value="Female">Female</label>
+                        <label><input type="radio" name="gender" value="Doesn't matter">Doesn't matter</label>
+                    </p>
+
+                    <p>Fellow friends your future dog needs to get along with: 
+                    <label><input type="checkbox" name="getAlongWith">Other Dogs</label>
+                    <label><input type="checkbox" name="getAlongWith">Cats</label>
+                    <label><input type="checkbox" name="getAlongWith">Children</label>
+                    </p>
+
+                    <input type="reset"
+                        value="Reset">
+                    <input onclick="validateDogForm(event)" type="submit"
+                        value="Submit">
+                        
+                </form>
+            </fieldset>
+
+            <fieldset>
+                <legend>Fill out this form if you're looking for a cat:</legend>
+                <form id="catForm">
+                    <p>What are the breeds you prefer?</p>
+                    <label><input type="checkbox" name="preferredBreed">Siamese</label>
+                    <label><input type="checkbox" name="preferredBreed">British Shorthair</label>
+                    <label><input type="checkbox" name="preferredBreed">Maine Coon</label>
+                    <label><input type="checkbox" name="preferredBreed">Sphynx</label>
+                    <label><input type="checkbox" name="preferredBreed">American Shorthair</label>
+                    <label><input type="checkbox" name="preferredBreed">Scottish Fold</label>
+                    <label><input type="checkbox" name="preferredBreed">Siberian</label>
+                    <label><input type="checkbox" name="preferredBreed">Russian Blue</label>
+                    <label><input type="checkbox" name="preferredBreed">Munchkin</label>
+                    <label><input type="checkbox" name="preferredBreed">Devon Rex</label>
+                    <label><input type="checkbox" name="preferredBreed">Balinese</label>
+                    <label><input type="checkbox" name="preferredBreed">Himalayan</label>
+                    <label><input type="checkbox" name="preferredBreed">Japanese Bobtail</label>
+                    <label><input type="checkbox" name="preferredBreed">Ragamuffin</label>
+                    <label><input type="checkbox" name="preferredBreed">Somali</label>
+                    <label><input type="checkbox" name="preferredBreed">Ragdoll</label>
+                    <label><input type="checkbox" name="preferredBreed">Doesn't matter</label>
+
+                    <p>
+                        Preferred age of animal:
+                        <select name="age" id="catAge">
+                            <option>3 months to 1 year</option>
+                            <option>1 to 3 years</option>
+                            <option>3 to 5 years</option>
+                            <option>5 to 10 years</option>
+                            <option>10 to 15 years</option>
+                            <option>15 years and older</option>
+                            <option>Doesn't matter</option>
+                        </select>
+                    </p>
+
+                    <p>Preferred Gender: 
+                        <label><input type="radio" name="gender" value="Male">Male</label>
+                        <label><input type="radio" name="gender" value="Female">Female</label>
+                        <label><input type="radio" name="gender" value="Doesn't matter">Doesn't matter</label>
+                    </p>
+
+                    <p>Fellow friends your future cat needs to get along with: 
+                    <label><input type="checkbox" name="getAlongWith">Other Cats</label>
+                    <label><input type="checkbox" name="getAlongWith">Dogs</label>
+                    <label><input type="checkbox" name="getAlongWith">Children</label>
+                    </p>
+
+                    <input type="reset"
+                        value="Reset">
+                    <input onclick="validateCatForm(event)" type="submit"
+                        value="Submit">
+                </form>
+            </fieldset>
+            </main>
+
+        </div>
+    </div>
